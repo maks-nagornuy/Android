@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="24dp">
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="lab"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+    <EditText
+            android:id="@+id/editNum1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введіть перше число"
+            android:inputType="numberDecimal"/>
+
+    <EditText
+            android:id="@+id/editNum2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введіть друге число"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp"/>
+
+    <RadioGroup
+            android:id="@+id/radioGroupOps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp">
+        <RadioButton android:id="@+id/rbAdd" android:text="+" android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"/>
+        <RadioButton android:id="@+id/rbSub" android:text="-" android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"/>
+        <RadioButton android:id="@+id/rbMul" android:text="*" android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"/>
+        <RadioButton android:id="@+id/rbDiv" android:text="/" android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОК"
+            android:layout_marginTop="20dp"/>
+
+    <TextView
+            android:id="@+id/tvResultDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:textColor="#3F51B5"/>
+
+</LinearLayout>
